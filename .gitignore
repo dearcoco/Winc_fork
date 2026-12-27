@@ -7,3 +7,8 @@ docs/
 .devin/
 .claude/
 .codex/
+
+# 노트 앱의 DB와 백업: 개인 노트가 들어 있어 커밋하지 않는다
+*.db
+*.db-wal
+*.db-shm
