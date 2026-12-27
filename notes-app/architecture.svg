@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 476" width="760" height="476" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" role="img" aria-label="노트 관리는 새로 만들고 편집과 보기만 winc를 쓴다"><defs><marker id="new" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2a78d6"/></marker><marker id="old" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b9b7ab"/></marker></defs><rect width="760" height="476" fill="#ffffff"/>
+<text x="24" y="30" text-anchor="start" font-size="15" font-weight="600" fill="#1a1a19">노트 관리는 새로 만들고 편집과 보기만 winc를 쓴다</text>
+<rect x="24" y="46" width="14" height="14" rx="3" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/><rect x="166" y="46" width="14" height="14" rx="3" fill="#fff" stroke="#b9b7ab" stroke-width="1.25"/>
+<text x="46" y="58" text-anchor="start" font-size="11.5" fill="#5c5b55">새로 만드는 부분</text>
+<text x="188" y="58" text-anchor="start" font-size="11.5" fill="#5c5b55">기존 winc</text>
+<rect x="24" y="84" width="310" height="84" rx="8" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/>
+<text x="179" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">노트 화면 (Trilium 참고)</text>
+<text x="179" y="131" text-anchor="middle" font-size="11.5" fill="#5c5b55">노트 트리, 제목, 이동, 순서</text>
+<text x="179" y="149" text-anchor="middle" font-size="11.5" fill="#5c5b55">보호와 잠금, 백업과 복원</text>
+<rect x="426" y="84" width="310" height="84" rx="8" fill="#ffffff" stroke="#b9b7ab" stroke-width="1.25"/>
+<text x="581" y="110" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">winc 에디터와 뷰어</text>
+<text x="581" y="131" text-anchor="middle" font-size="11.5" fill="#5c5b55">마크다운 편집, 미리보기</text>
+<text x="581" y="149" text-anchor="middle" font-size="11.5" fill="#5c5b55">이미지 복사·붙여넣기, 크기 조정</text>
+<rect x="426" y="212" width="310" height="44" rx="8" fill="#ffffff" stroke="#b9b7ab" stroke-width="1.25"/>
+<text x="581" y="239" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">winc_backend::fs</text>
+<rect x="426" y="300" width="310" height="60" rx="8" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/>
+<text x="581" y="325" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">serve_store</text>
+<text x="581" y="345" text-anchor="middle" font-size="11.5" fill="#5c5b55">파일 요청을 노트 요청으로 바꾼다</text>
+<rect x="24" y="300" width="310" height="60" rx="8" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/>
+<text x="179" y="325" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">winc-notes (rusqlite)</text>
+<text x="179" y="345" text-anchor="middle" font-size="11.5" fill="#5c5b55">저장, 트리, 암호화, 백업</text>
+<rect x="24" y="408" width="310" height="44" rx="8" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/>
+<text x="179" y="435" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">notes.db</text>
+<rect x="426" y="408" width="310" height="44" rx="8" fill="#e4eefa" stroke="#2a78d6" stroke-width="2"/>
+<text x="581" y="435" text-anchor="middle" font-size="13" font-weight="600" fill="#1a1a19">백업 폴더 (최근 3개)</text>
+<path d="M334 126H426" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M179 168V300" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M581 256V300" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M426 330H334" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M179 360V408" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M280 360V384H581V408" fill="none" stroke="#2a78d6" stroke-width="1.25" marker-end="url(#new)"/>
+<path d="M581 168V212" fill="none" stroke="#b9b7ab" stroke-width="1.25" marker-end="url(#old)"/>
+<text x="380" y="116" text-anchor="middle" font-size="11.5" fill="#5c5b55">노트 열기</text>
+<text x="190" y="238" text-anchor="start" font-size="11.5" fill="#5c5b55">직접 호출</text>
+<text x="592" y="282" text-anchor="start" font-size="11.5" fill="#5c5b55">노트 ID로 된 경로</text>
+</svg>
